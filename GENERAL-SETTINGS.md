@@ -1,9 +1,27 @@
-# 📘 Documentación de Variables de Configuración
 
-Este documento describe las variables de configuración del sistema, organizadas por categoría.  
-Cada variable incluye su **nombre**, **tipo de dato** y **descripción funcional**.
+# 📘 Configuration Variables Documentation
 
----
+This document describes the system configuration variables, grouped by category.  
+Each variable includes its **name**, **data type**, and **functional description**.
+
+Example
+```json
+{
+  "id": 1,
+  "name_key": "PRIORITIZATION_MODEL_SEVERITY",
+  "value": "True",
+  "category": "MODEL_PRIORIZATION",
+  "data_type": "BOOLEAN",
+  "description": "Enable prioritization model based on severity",
+  "status": true,
+  "created": "2025-12-15T14:56:59.376342-05:00",
+  "updated": "2025-12-15T16:55:36.343784-05:00"
+}
+```
+
+All configuration variables follow the structure shown below:
+
+## 📦 JSON Structure Example
 
 ## 🔧 MODEL_PRIORIZATION
 
@@ -122,3 +140,5 @@ Cada variable incluye su **nombre**, **tipo de dato** y **descripción funcional
 Define cómo se presentan visualmente los estados finales de los findings.
 
 **Formato del valor:**
+
+
