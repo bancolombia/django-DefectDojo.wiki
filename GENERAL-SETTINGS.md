@@ -25,120 +25,204 @@ All configuration variables follow the structure shown below:
 
 ## 🔧 MODEL_PRIORIZATION
 
+
+# 📦 Configuration Variables (Extracted from JSON)
+
+Below is the list of configuration variables with their **name**, **type**, **value**, **category**, and **description**.
+
+---
+
+## 🔧 MODEL_PRIORIZATION
+
 ### PRIORITIZATION_MODEL_SEVERITY
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita el modelo de priorización basado en severidad.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables prioritization model based on severity.
 
 ### PRIORITIZATION_MODEL_PRIORITY
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita el modelo de priorización basado en prioridad.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables prioritization model based on priority.
+
+---
+
+## 📊 DISPLAY STATUS
+
+### Active, Verified, Risk Pending
+- **Type:** LIST  
+- **Value:** Risk Pending, view_risk, Red  
+- **Description:** Final status of findings.
+
+### Under Review, Active, Risk Pending
+- **Type:** LIST  
+- **Value:** Under Review, view_review, Red  
+- **Description:** Final status of findings.
+
+### Inactive, Verified, Mitigated, Risk Pending
+- **Type:** LIST  
+- **Value:** Closed, view_transfer, Green  
+- **Description:** Final status of findings.
+
+*(...and so on for all display status entries...)*
 
 ---
 
 ## 🤖 IA_RECOMMENDATION
 
 ### TAGS_IA_RECOMMENDATION
-- **Tipo:** LIST  
-- **Descripción:** Productos habilitados para el flujo de recomendaciones por IA.
+- **Type:** LIST  
+- **Value:** engine_iac, engine_secret, engine_container, engine_dependencies, fluidattacks, c2c, sonarqube, 7way, prisma, images, lambdas  
+- **Description:** Products enabled for AI recommendation flow.
 
 ### REPOSITORY_IA_RECOMMENDATION
-- **Tipo:** LIST  
-- **Descripción:** Repositorios permitidos para mostrar el flujo de recomendaciones de IA.
+- **Type:** LIST  
+- **Value:** Azure DevOps, GitHub  
+- **Description:** Repositories allowed for AI recommendation flow.
 
 ### PRODUCT_NAMES_IA_RECOMMENDATION
-- **Tipo:** LIST  
-- **Descripción:** Productos habilitados para el flujo de recomendaciones por IA.
+- **Type:** LIST  
+- **Value:** *(empty)*  
+- **Description:** Products enabled for AI recommendation flow.
 
 ### PRODUCT_EXCLUDE_IA_RECOMMENDATION
-- **Tipo:** LIST  
-- **Descripción:** Excluye los productos definidos. Esta regla se inhabilita si el producto se encuentra en `PRODUCT_NAMES_IA_RECOMMENDATION`.
+- **Type:** LIST  
+- **Value:** *(empty)*  
+- **Description:** Excludes defined products. Disabled if product is in PRODUCT_NAMES_IA_RECOMMENDATION.
 
 ### PRODUCT_TYPES_IA_RECOMMENDATION
-- **Tipo:** LIST  
-- **Descripción:** Tipos de producto permitidos para mostrar recomendaciones de IA.
+- **Type:** LIST  
+- **Value:** CDE-INGENIERIA-DE-TI-DEVEXP  
+- **Description:** Allowed product types for AI recommendation flow.
 
 ### CVE_IA_RECOMMENDATION
-- **Tipo:** STRING  
-- **Descripción:** Expresión regular para validar CVEs permitidos en el flujo de IA.
+- **Type:** STRING  
+- **Value:** .*  
+- **Description:** Regex validation for allowed CVEs in AI flow.
 
 ### HOST_LOGIN_IA_RECOMMENDATION
-- **Tipo:** STRING  
-- **Descripción:** Host de login para obtener el token de Marvin.
+- **Type:** STRING  
+- **Value:** https://5124fb7b-9e1e-4c66-81d3-b1975ffc2cce.mock.pstmn.io  
+- **Description:** Login host to obtain Marvin token.
 
 ### HOST_IA_RECOMMENDATION
-- **Tipo:** STRING  
-- **Descripción:** Host del endpoint de Marvin para generación de token.
+- **Type:** STRING  
+- **Value:** https://5124fb7b-9e1e-4c66-81d3-b1975ffc2cce.mock.pstmn.io  
+- **Description:** Marvin endpoint host for token generation.
 
 ### HOST_IA_RECOMMENDATION_CORE
-- **Tipo:** STRING  
-- **Descripción:** Host del endpoint core de Marvin para generar hilos de IA.
+- **Type:** STRING  
+- **Value:** https://5124fb7b-9e1e-4c66-81d3-b1975ffc2cce.mock.pstmn.io  
+- **Description:** Marvin core endpoint host for AI thread generation.
 
 ### IA_MESSAGE
-- **Tipo:** STRING  
-- **Descripción:** Mensaje enviado a la IA para analizar el finding.
+- **Type:** STRING  
+- **Value:** Analiza el finding  
+- **Description:** Message sent to AI for finding analysis.
 
 ### ia_agent_id
-- **Tipo:** STRING  
-- **Descripción:** Identificador del agente de IA (Marvin).
+- **Type:** STRING  
+- **Value:** marvin_ia_recommendation_agent  
+- **Description:** AI agent identifier (Marvin).
 
 ---
 
 ## 🚩 FEATURE_FLAG
 
-### NEW_DASBOARD
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita el nuevo dashboard.
+### NEW_DASHBOARD
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables the new dashboard.
 
 ### ENABLE_CORRELATED_FINDING
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita o deshabilita el flujo automático de aceptación de findings correlacionados.
+- **Type:** BOOLEAN  
+- **Value:** False  
+- **Description:** Enables/disables automatic acceptance of correlated findings.
 
 ### ENABLE_CORRELATED_FINDING_REIMPORT_SCAN
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita la aceptación automática de findings correlacionados en reimport scan.
+- **Type:** BOOLEAN  
+- **Value:** False  
+- **Description:** Enables automatic acceptance of correlated findings during reimport scan.
 
 ### ENABLE_ASYNCHRONOUS_REPORT_GENERATION
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita la generación asíncrona de reportes y el envío del link por correo.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables asynchronous report generation and email link delivery.
 
 ### ENABLE_SECURITY_POSTURE
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita el flujo de postura de seguridad.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables security posture flow.
 
 ### DISABLE_OLD_METRICS
-- **Tipo:** BOOLEAN  
-- **Descripción:** Deshabilita métricas antiguas de DefectDojo.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Disables old DefectDojo metrics.
 
 ### USERS_PERMISSION_VIEW_FINDINGS
-- **Tipo:** LIST  
-- **Descripción:** Usuarios habilitados para ver todos los findings (`all` habilita a todos).
+- **Type:** LIST  
+- **Value:** all  
+- **Description:** Users allowed to view all findings (`all` enables everyone).
 
 ### ENABLE_VS_INTEGRATIONS
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita la integración con VulSolver.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables VulSolver integration.
 
 ### ENABLE_RATE_LIMITER_VIEW
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita el rate limit a nivel de vistas de Django.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables rate limiting at Django view level.
 
 ### ENABLE_PERMISSIONS_API
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita la respuesta de permisos a nivel de API.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables permission response at API level.
 
 ### GROUPS_TO_RECLASSIFY_ORPHANS
-- **Tipo:** LIST  
-- **Descripción:** Grupos autorizados para usar el módulo de reclasificación de huérfanos.
+- **Type:** LIST  
+- **Value:** Reclassify_Orphans  
+- **Description:** Groups authorized for orphan reclassification module.
 
 ### ENABLE_UPDATE_PRIORITY_EPSS_KEV_ON_IMPORT_SCAN
-- **Tipo:** BOOLEAN  
-- **Descripción:** Habilita la actualización automática de prioridad, EPSS y KEV durante el import scan.
+- **Type:** BOOLEAN  
+- **Value:** True  
+- **Description:** Enables automatic update of priority, EPSS, and KEV during import scan.
 
 ---
 
-## 📊 DISPLAY STATUS
+## 📊 SECURITY_POSTURE
 
-Define cómo se presentan visualmente los estados finales de los findings.
+### SECURITY_POSTURE_STATUS
+- **Type:** DICT  
+- **Value:** {'APETITO': 3.88, 'TOLERANCIA': 7.42, 'EXCEDIDO': 7.43}  
+- **Description:** Values to determine engagement posture status.
 
-**Formato del valor:**
+### DEVSECOPS_ADOPTION_INCLUDE_TAGS
+- **Type:** LIST  
+- **Value:** engine_container, engine_secret, engine_dependencies, sonarqube, engine_iac, engine_dast, fluidattacks, fluid_hacker, 7waysecurity, fluid_event, devsecops_hacker, tenable, prisma, c2c  
+- **Description:** Tags included in security posture report.
+
+### DEVSECOPS_ADOPTION_EXCLUDE_TAGS
+- **Type:** LIST  
+- **Value:** transferred, duplicated  
+- **Description:** Tags excluded from security posture report.
+
+### HACKING_CONTINUOUS_TAGS
+- **Type:** LIST  
+- **Value:** hacking_continuo, fluid_event  
+- **Description:** Tags for continuous hacking practice.
+
+### HACKING_CONTINUOUS_DAYS_TOLERANCE
+- **Type:** INT  
+- **Value:** 30  
+- **Description:** Days tolerance for continuous hacking engagement.
+
+### HACKING_CONTINUOUS_EVENT_TAGS
+- **Type:** LIST  
+- **Value:** fluid_event  
+- **Description:** Tags- **Description:** Tags for hacking event findings.
+
+---
+
 
 
