@@ -30,15 +30,22 @@ Below is the list of configuration variables with their **name**, **type**, **va
 
 ## 🔧 MODEL_PRIORIZATION
 
+
+## 📊 PRIORITIZATION_MODEL
+
 ### PRIORITIZATION_MODEL_SEVERITY
 - **Type:** BOOLEAN  
 - **Value:** True  
-- **Description:** Enables prioritization model based on severity.
+- **Description:** Enables prioritization model based on severity.  
 
-### PRIORITIZATION_MODEL_PRIORITY
-- **Type:** BOOLEAN  
-- **Value:** True  
-- **Description:** Enables prioritization model based on priority.
+#### **Ejemplo en JSON**
+```json
+{
+    "name_key": "PRIORITIZATION_MODEL_SEVERITY",
+    "data_type": "BOOLEAN",
+    "value": true,
+    "description": "Enables prioritization model based on severity."
+}
 
 ---
 
