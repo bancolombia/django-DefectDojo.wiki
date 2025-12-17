@@ -220,5 +220,35 @@ Below is the list of configuration variables with their **name**, **type**, **va
 
 ---
 
+## 📊 RATE_LIMIT
+
+### RATE_LIMIT_WEB_USERS
+- **Type:** STRING  
+- **Value:** `20000/minute`  
+- **Description:** Rate limit para los usuarios que interactúan bajo la interfaz web con roles diferentes al **api-importer**.   
+- **Status:** ✅ Activo  
+
+### RATE_LIMIT_SUPERUSERS
+- **Type:** STRING  
+- **Value:** `20000/minute`  
+- **Description:** Rate limit para los super usuarios (**admin**).  
+
+
+### RATE_LIMIT_API_IMPORTERS
+- **Type:** STRING  
+- **Value:** `20000/minute`  
+- **Description:** Rate limit para los usuarios con rol **api-importer**.   
+
+---
+
+### RATE_LIMIT_API_MAINTAINERS
+- **Type:** STRING  
+- **Value:** `20000/minute`  
+- **Description:** Rate limit para los usuarios con rol **maintainer**.  
+- **Created:** 2025-07-09T09:50:31.238164-05:00  
+- **Updated:** 2025-07-09T09:51:35.730048-05:00  
+- **Status:** ✅ Activo  
+
+
 
 
