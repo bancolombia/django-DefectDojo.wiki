@@ -245,5 +245,33 @@ Below is the list of configuration variables with their **name**, **type**, **va
 - **Description:** Rate limit para los usuarios con rol **maintainer**. 
 
 
+### Copiar JSON
+<div style="border:1px solid #ccc; padding:10px; border-radius:5px;">
+  <pre id="json-block" style="background:#f4f4f4; padding:10px; border-radius:5px;">
+{
+    "id": 200,
+    "name_key": "RATE_LIMIT_WEB_USERS",
+    "value": "20000/minute",
+    "category": "RATE_LIMIT",
+    "data_type": "STRING",
+    "description": "Rate limit para los usuarios que interactuan bajo la interfaz web con roles diferenes al api-importer",
+    "updated": "2025-07-09T09:40:02.751895-05:00",
+    "created": "2025-07-08T09:54:37.692953-05:00",
+    "status": true
+}
+  </pre>
+  <button onclick="copyJSON()" style="margin-top:10px; padding:8px 12px; background:#0078D7; color:#fff; border:none; border-radius:4px; cursor:pointer;">
+    📋 Copiar JSON
+  </button>
+</div>
+
+<script<script>
+function copyJSON() {
+    const jsonText = document.getElementById('json-block').innerText;
+    navigator.clipboard.writeText(jsonText).then(() => {
+        alert('✅ JSON copiado al portapapeles');
+    });
+}
+
 
 
