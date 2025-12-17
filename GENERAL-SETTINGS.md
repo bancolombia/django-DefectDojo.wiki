@@ -38,7 +38,7 @@ Below is the list of configuration variables with their **name**, **type**, **va
 - **Value:** True  
 - **Description:** Enables prioritization model based on severity.  
 
-#### **Ejemplo en JSON**
+#### **Example en JSON**
 ```json
 {
     "name_key": "PRIORITIZATION_MODEL_SEVERITY",
@@ -46,7 +46,7 @@ Below is the list of configuration variables with their **name**, **type**, **va
     "value": true,
     "description": "Enables prioritization model based on severity."
 }
-
+```
 ---
 
 ## 📊 DISPLAY STATUS
