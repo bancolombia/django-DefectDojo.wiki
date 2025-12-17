@@ -21,10 +21,6 @@ Example
 
 All configuration variables follow the structure shown below:
 
-## 📦 JSON Structure Example
-
-## 🔧 MODEL_PRIORIZATION
-
 
 # 📦 Configuration Variables (Extracted from JSON)
 
