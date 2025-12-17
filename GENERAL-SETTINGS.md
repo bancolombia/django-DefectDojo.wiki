@@ -239,15 +239,10 @@ Below is the list of configuration variables with their **name**, **type**, **va
 - **Value:** `20000/minute`  
 - **Description:** Rate limit para los usuarios con rol **api-importer**.   
 
----
-
 ### RATE_LIMIT_API_MAINTAINERS
 - **Type:** STRING  
 - **Value:** `20000/minute`  
-- **Description:** Rate limit para los usuarios con rol **maintainer**.  
-- **Created:** 2025-07-09T09:50:31.238164-05:00  
-- **Updated:** 2025-07-09T09:51:35.730048-05:00  
-- **Status:** ✅ Activo  
+- **Description:** Rate limit para los usuarios con rol **maintainer**. 
 
 
 
