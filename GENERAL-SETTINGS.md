@@ -79,12 +79,12 @@ Below is the list of configuration variables with their **name**, **type**, **va
 
 ## 🤖 IA_RECOMMENDATION
 
-TAGS_IA_RECOMMENDATION
+### TAGS_IA_RECOMMENDATION
 - **Type:** LIST  
 - **Value:** engine_iac, engine_secret, engine_container, engine_dependencies, fluidattacks, c2c, sonarqube, 7way, prisma, images, lambdas  
 - **Description:** Products enabled for AI recommendation flow.
 
-REPOSITORY_IA_RECOMMENDATION
+### REPOSITORY_IA_RECOMMENDATION
 - **Type:** LIST  
 - **Value:** Azure DevOps, GitHub  
 - **Description:** Repositories allowed for AI recommendation flow.
