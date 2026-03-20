@@ -47,13 +47,14 @@ Below is the list of configuration variables with their **name**, **type**, **va
     "description": "Enables prioritization model based on severity."
 }
 ```
----
+
 ### REGEX
 
 ### REGEX_VALIDATION_NAME
 - **Type:** STRING  
 - **Value:** [<>;&\\(\\)\\{\\};:\\[\\]']  
 - **Description:** Validation of special characters to prevent XSS vulnerabilities.
+
 
 ## 📊 DISPLAY STATUS
 
