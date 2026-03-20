@@ -48,6 +48,12 @@ Below is the list of configuration variables with their **name**, **type**, **va
 }
 ```
 ---
+### REGEX
+
+### REGEX_VALIDATION_NAME
+- **Type:** STRING  
+- **Value:** [<>;&\\(\\)\\{\\};:\\[\\]']  
+- **Description:** Validation of special characters to prevent XSS vulnerabilities.
 
 ## 📊 DISPLAY STATUS
 
@@ -266,19 +272,8 @@ Below is the list of configuration variables with their **name**, **type**, **va
     "created": "2025-07-08T09:54:37.692953-05:00",
     "status": true
 }
-  </pre>
-  <button onclick="copyJSON()" style="margin-top:10px; padding:8px 12px; background:#0078D7; color:#fff; border:none; border-radius:4px; cursor:pointer;">
-    📋 Copiar JSON
-  </button>
-</div>
 
-<script<script>
-function copyJSON() {
-    const jsonText = document.getElementById('json-block').innerText;
-    navigator.clipboard.writeText(jsonText).then(() => {
-        alert('✅ JSON copiado al portapapeles');
-    });
-}
+
 
 
 
