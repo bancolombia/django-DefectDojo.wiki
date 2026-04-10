@@ -79,6 +79,16 @@ Below is the list of configuration variables with their **name**, **type**, **va
 
 ## 🤖 IA_RECOMMENDATION
 
+### HOST_IA_RECOMMENDATION_VERSION
+- **Type:** STRING  
+- **Value:** v1 | v2  
+- **Description:** versoin id used.
+
+### IA_AGENT_ID
+- **Type:** STRING  
+- **Value:** agent_id  
+- **Description:** Agent Id used.
+
 ### TAGS_IA_RECOMMENDATION
 - **Type:** LIST  
 - **Value:** engine_iac, engine_secret, engine_container, engine_dependencies, fluidattacks, c2c, sonarqube, 7way, prisma, images, lambdas  
