@@ -268,6 +268,10 @@ Below is the list of configuration variables with their **name**, **type**, **va
 - **Value:** `20000/minute`  
 - **Description:** Rate limit para los usuarios con rol **maintainer**. 
 
+### USER_REVIEWERS_MAINTAINER
+- **Type:** STRING  
+- **Value:** `20000/minute`  
+- **Description:** Esta variable sirve para determina el user_name del suario que se encargar de revisar las solicitudes de **peer review**. 
 
 
 
