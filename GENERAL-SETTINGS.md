@@ -273,5 +273,33 @@ Below is the list of configuration variables with their **name**, **type**, **va
 - **Value:** `devsecops`  
 - **Description:** Esta variable sirve para determina el user_name del suario que se encargar de revisar las solicitudes de **peer review**. 
 
+### AZURE_DEVOPS_ORGANIZATION_URL
+- **Type:** STRING  
+- **Value:** `https://dev.azure.com/Grupo`  
+- **CATEGORY:** `PEER REVIEW`  
+- **Description:** Esta variable sirve para definir la organización para el flujo de peer review en la creación automática de work item **. 
 
+### AZURE_DEVOPS_PROJECT
+- **Type:** STRING  
+- **Value:** `project name`  
+- **CATEGORY:** `PEER REVIEW`  
+- **Description:** Esta variable sirve para definir el project para el flujo de peer review en la creación automática de work item **. 
+
+### AZURE_DEVOPS_TEAM_NAME
+- **Type:** STRING  
+- **Value:** `project name`  
+- **CATEGORY:** `PEER REVIEW`  
+- **Description:** Esta variable sirve para definir la organización para el flujo de peer review en la creación automática de work item **. 
+
+### AZURE_DEVOPS_IMPACT_TEAM
+- **Type:** STRING  
+- **Value:** `project name`  
+- **CATEGORY:** `PEER REVIEW`  
+- **Description:** Esta variable sirve para definir impacto económico para el flujo de peer review en la creación automática de work item **. 
+
+### AZURE_DEVOPS_WORK_ITEM_TYPE
+- **Type:** STRING  
+- **Value:** `project name`  
+- **CATEGORY:** `PEER REVIEW`  
+- **Description:** Esta variable sirve para definir el timo de work_item para el flujo de peer review en la cracion automatica de work item **. 
 
