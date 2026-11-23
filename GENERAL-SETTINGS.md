@@ -303,3 +303,11 @@ Below is the list of configuration variables with their **name**, **type**, **va
 - **CATEGORY:** `PEER REVIEW`  
 - **Description:** Esta variable sirve para definir el timo de work_item para el flujo de peer review en la cracion automatica de work item **. 
 
+### GROUPS_SECURITY_PEER_REVIEW
+- **Type:** LIST
+- **Value:** `TAGS NAMES`  
+- **CATEGORY:** `PEER REVIEW`  
+- **Description:** Esta variable sirve para indicar los grupos de segurida a los cuales de le deben cear el woki_tem de forma automatica **. 
+
+
+
